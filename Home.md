@@ -64,7 +64,7 @@ When the reader has completed this Code Pattern, they will understand how to:
 
 # Blog
 
-TODO
+Drafting blog post here: https://ibm.ent.box.com/notes/334872469594
 
 # Links
 
