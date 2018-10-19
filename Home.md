@@ -18,7 +18,7 @@ With Watson Studio & Machine Learning, Db2, and Secure Gateway, it is possible t
 
 # Author
 
-By Shruthi Subbaiah Machimada, Roger Adam Massachi, Dolph Mathews, Roger E. Sanders
+By Shruthi Subbaiah Machimada, Dolph Mathews
 
 # Code
 
